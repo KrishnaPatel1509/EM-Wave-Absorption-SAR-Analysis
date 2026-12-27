@@ -1,0 +1,16 @@
+tissue,frequency_hz,conductivity_S_per_m,relative_permittivity_real,density_kg_per_m3,source_status
+Skin,900000000.0,0.87,38.0,1100.0,transcribed_from_user_report_tables_2_7_8_unverified
+Skin,2450000000.0,1.46,35.1,1100.0,transcribed_from_user_report_tables_2_7_8_unverified
+Skin,28000000000.0,21.5,15.3,1100.0,transcribed_from_user_report_tables_2_7_8_unverified
+Fat,900000000.0,0.05,5.5,910.0,transcribed_from_user_report_tables_2_7_8_unverified
+Fat,2450000000.0,0.1,5.3,910.0,transcribed_from_user_report_tables_2_7_8_unverified
+Fat,28000000000.0,1.6,3.0,910.0,transcribed_from_user_report_tables_2_7_8_unverified
+Muscle,900000000.0,0.94,55.0,1040.0,transcribed_from_user_report_tables_2_7_8_unverified
+Muscle,2450000000.0,1.74,52.7,1040.0,transcribed_from_user_report_tables_2_7_8_unverified
+Muscle,28000000000.0,22.0,20.0,1040.0,transcribed_from_user_report_tables_2_7_8_unverified
+Bone,900000000.0,0.09,11.4,1900.0,transcribed_from_user_report_tables_2_7_8_unverified
+Bone,2450000000.0,0.19,10.6,1900.0,transcribed_from_user_report_tables_2_7_8_unverified
+Bone,28000000000.0,3.0,4.5,1900.0,transcribed_from_user_report_tables_2_7_8_unverified
+Brain_Grey,900000000.0,0.74,48.9,1040.0,transcribed_from_user_report_tables_2_7_8_unverified
+Brain_Grey,2450000000.0,1.44,45.8,1040.0,transcribed_from_user_report_tables_2_7_8_unverified
+Brain_Grey,28000000000.0,21.0,18.5,1040.0,transcribed_from_user_report_tables_2_7_8_unverified

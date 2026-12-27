@@ -1,0 +1,2 @@
+tissue,frequency_hz,conductivity_S_per_m,density_kg_per_m3,internal_E_rms_V_per_m,local_point_SAR_W_per_kg,interpretation
+Muscle,900000000.0,0.94,1040.0,60.0,3.253846153846154,point/local calculation only; not a 10-g averaged compliance result

@@ -1,0 +1,4 @@
+GitHub repository name: EM-Wave-Absorption-SAR-Analysis
+Suggested description: Reproducible Python study of frequency-dependent electromagnetic wave propagation, tissue penetration depth and local SAR in biological tissues.
+Topics: electromagnetics, SAR, RF, microwave, mmWave, biological-tissues, dosimetry, Python, computational-electromagnetics
+Initial data provenance: Transcribed from supplied academic report Tables 2, 7 and 8; not yet independently verified.
